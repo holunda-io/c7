@@ -79,7 +79,6 @@ class ProcessEngineCoverageExtension(
         detailedCoverageLogging, handleTestMethodCoverage, excludedProcessDefinitionKeys,
         classCoverageAssertionConditions, testMethodNameToCoverageConditions, reportDirectory)
 
-
     override fun initializeProcessEngine() {
         if (processEngineConfiguration == null) {
             processEngineConfiguration = if (configurationResource == DEFAULT_CONFIG_RESOURCE
@@ -98,7 +97,7 @@ class ProcessEngineCoverageExtension(
         processEngine = processEngineConfiguration.buildProcessEngine()
     }
 
-    override fun postProcessTestInstance(testInstance: Any?, context: ExtensionContext) {
+    override fun postProcessTestInstance(testInstance: Any, context: ExtensionContext) {
         super.postProcessTestInstance(testInstance, context)
         initializeServices()
         ProcessEngineAdapter(processEngine, coverageCollector).initializeListeners()
