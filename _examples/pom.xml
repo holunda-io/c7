@@ -19,7 +19,7 @@
 
   <properties>
     <!-- Plugin versions are independent of imported dependency BOMs. -->
-    <spring-boot-maven-plugin.version>3.5.16</spring-boot-maven-plugin.version>
+    <spring-boot-maven-plugin.version>4.2.0</spring-boot-maven-plugin.version>
     <dokka.skip>true</dokka.skip>
     <maven.javadoc.skip>true</maven.javadoc.skip>
     <maven.source.skip>true</maven.source.skip>
