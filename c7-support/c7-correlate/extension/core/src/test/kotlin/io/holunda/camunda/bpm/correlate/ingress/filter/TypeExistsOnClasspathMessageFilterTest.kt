@@ -72,11 +72,23 @@ internal class TypeExistsOnClasspathMessageFilterTest {
   }
 
   @Test
+  fun `should reject payloads with no separator`() {
+    val loader = rejectingLoader { NoClassDefFoundError("missing") }
+    assertThat(accepts(TypeExistsOnClasspathMessageFilter(loader), PayloadType::class.java.name)).isFalse
+  }
+
+  @Test
   fun `should report module readability errors`() {
     val loader = rejectingLoader { IllegalAccessError("unreadable module") }
     assertThatThrownBy { accepts(TypeExistsOnClasspathMessageFilter(loader), PayloadType::class.java.name) }
       .isInstanceOf(IllegalStateException::class.java)
       .hasCauseInstanceOf(IllegalAccessError::class.java)
+  }
+
+  @Test
+  fun `should reject when IllegalArgumentException is thrown`() {
+    val loader = rejectingLoader { IllegalArgumentException("illegal argument") }
+    assertThat(accepts(TypeExistsOnClasspathMessageFilter(loader), PayloadType::class.java.name)).isFalse
   }
 
   @Test
