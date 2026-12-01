@@ -21,8 +21,12 @@ If you are interested in out implementation Camunda Java API by the REST client,
 
 ## External dependencies
 
-The library is neither providing Spring Boot nor other the dependencies.
-If you are interested in providing them, make sure to use BOM imports:
+The client libraries declare Spring Boot, Spring Framework, and Jakarta annotations as `provided` where used.
+Applications using these libraries directly must supply the required dependencies at runtime.
+The full starters bring the Spring Boot and OpenFeign integration transitively, including the `starter-provided` variants,
+whose suffix refers to the Camunda engine supplied by the application.
+
+Use BOM imports to manage compatible dependency versions; importing a BOM does not add dependencies to the classpath:
 
 ```xml
 <dependencyManagement>
