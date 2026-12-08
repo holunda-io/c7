@@ -35,24 +35,25 @@
   <dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>io.holunda.c7._</groupId>
-        <artifactId>${spring-boot-bom.artifactId}</artifactId>
-        <version>${project.version}</version>
-        <type>pom</type>
-        <scope>import</scope>
-      </dependency>
-
-      <dependency>
         <groupId>org.camunda.commons</groupId>
         <artifactId>camunda-commons-bom</artifactId>
         <version>${camunda.version}</version>
         <scope>import</scope>
         <type>pom</type>
       </dependency>
+
       <dependency>
         <groupId>org.camunda.spin</groupId>
         <artifactId>camunda-spin-bom</artifactId>
         <version>${spin.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
+      <dependency>
+        <groupId>io.holunda.c7._</groupId>
+        <artifactId>${spring-boot-bom.artifactId}</artifactId>
+        <version>${project.version}</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
