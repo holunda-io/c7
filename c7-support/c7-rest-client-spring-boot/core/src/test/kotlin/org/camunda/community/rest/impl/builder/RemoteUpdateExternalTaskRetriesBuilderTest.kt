@@ -38,6 +38,20 @@ class RemoteUpdateExternalTaskRetriesBuilderTest {
   }
 
   @Test
+  fun set_with_null_values() {
+    whenever(externalTaskApiClient.setExternalTaskRetries(any())).thenReturn(
+      ResponseEntity.ok(null)
+    )
+    builder
+      .externalTaskQuery(null)
+      .historicProcessInstanceQuery(null)
+      .processInstanceQuery(null)
+      .externalTaskIds("externalTaskId")
+      .processInstanceIds("processInstanceId")
+      .set(5)
+  }
+
+  @Test
   fun setAsync() {
     whenever(externalTaskApiClient.setExternalTaskRetriesAsyncOperation(any())).thenReturn(
       ResponseEntity.ok(BatchDto().id("batchId").type("type").totalJobs(1).jobsCreated(1).batchJobsPerSeed(1).invocationsPerBatchJob(1).suspended(false))
