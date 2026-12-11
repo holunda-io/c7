@@ -3368,8 +3368,14 @@
 create a <code>feature/&lt;name&gt;</code> out of it and once it is completed create a pull request containing
 it. Please squash your commits before submitting and use semantic commit messages, if possible.</p>
 <h2 id="project-build">Project Build<a class="headerlink" href="#project-build" title="Permanent link">#</a></h2>
-<p>Perform the following steps to get a development setup up and running.</p>
-<div class="highlight"><pre><span></span><code>./mvnw<span class="w"> </span>clean<span class="w"> </span>install
+<p>Starting with version <strong>2026.12.1</strong>, building and running C7 libraries requires <strong>Java 21 or newer</strong>.
+Java and Kotlin sources compile to Java 21 bytecode; Java compilation also restricts JDK API usage to Java 21.
+Maven Enforcer rejects build JDKs older than Java 21.</p>
+<p>Install JDK 21, select it as specified in <code>.java-version</code>, and point <code>JAVA_HOME</code> to that installation.
+Both GitHub Actions build workflows read <code>.java-version</code> and therefore use JDK 21 as well.
+Use the checked-in Maven wrapper to build the project. Check the selected JDK before building:</p>
+<div class="highlight"><pre><span></span><code>./mvnw<span class="w"> </span>--version
+./mvnw<span class="w"> </span>clean<span class="w"> </span>install
 </code></pre></div>
 <h2 id="integration-tests">Integration Tests<a class="headerlink" href="#integration-tests" title="Permanent link">#</a></h2>
 <p>By default, the build command will ignore the run of <code>failsafe</code> Maven plugin executing the integration tests
@@ -3433,7 +3439,7 @@ will get notified.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="April 4, 2025 10:51:43 UTC">April 4, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 27, 2026 14:13:22 UTC">November 27, 2026</span>
   </span>
 
     
