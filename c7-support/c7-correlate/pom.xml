@@ -19,7 +19,7 @@
 
   <properties>
     <spring-boot-conditions.version>2.0.0</spring-boot-conditions.version>
-    <micrometer-core.version>1.15.12</micrometer-core.version>
+    <micrometer-core.version>1.18.0</micrometer-core.version>
   </properties>
 
   <modules>
