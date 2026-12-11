@@ -16,7 +16,7 @@
 
   <properties>
     <!-- Shared libraries are managed without importing Spring Boot. -->
-    <jackson-bom.version>2.21.4</jackson-bom.version>
+    <jackson-bom.version>2.23.0</jackson-bom.version>
     <byte-buddy.version>1.18.17</byte-buddy.version>
     <mockito.version>5.24.0</mockito.version>
     <h2.version>2.5.252</h2.version>
