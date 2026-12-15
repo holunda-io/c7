@@ -23,7 +23,7 @@
     <hamcrest.version>3.0</hamcrest.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
     <spin.version>7.24.0</spin.version>
-    <jgiven.version>2.0.3</jgiven.version>
+    <jgiven.version>3.0.0</jgiven.version>
     <axon-framework.version>4.13.3</axon-framework.version>
     <version.java>${java.version}</version.java>
     <kp.patternClassITest>**/*ITest.java,**/*IT.java,**/*ITest.kt,**/*IT.kt</kp.patternClassITest>
