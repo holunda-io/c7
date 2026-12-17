@@ -56,7 +56,7 @@
         "terser": "^5.51.3",
         "tw-animate-css": "^1.3.6",
         "typescript": "^5.0.0",
-        "vite": "^7.3.7",
+        "vite": "^7.3.8",
         "vite-plugin-singlefile": "^2.3.0"
     },
     "devEngines": {
