@@ -7,7 +7,7 @@
   <parent>
     <groupId>io.holunda.c7._</groupId>
     <artifactId>c7-process-test-coverage-regression-tests-parent</artifactId>
-    <version>2026.11.1</version>
+    <version>2026.12.1</version>
   </parent>
 
   <groupId>io.holunda.c7</groupId>
@@ -17,6 +17,18 @@
   <description>
     All library tests are here in order to allow compiling against Camunda Platform 7 release and regression testing against different versions.
   </description>
+
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>${spring-boot-bom.groupId}</groupId>
+        <artifactId>${spring-boot-bom.artifactId}</artifactId>
+        <version>${spring-boot-bom.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
 
   <dependencies>
     <dependency>

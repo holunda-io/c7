@@ -1,7 +1,7 @@
 {
   "name": "sonar-process-test-coverage-plugin",
   "license": "Apache-2.0",
-  "version": "2026.11.1",
+  "version": "2026.12.1-SNAPSHOT",
   "devDependencies": {
     "@babel/core": "^7.24.5",
     "@babel/preset-react": "^7.24.1",
@@ -11,10 +11,10 @@
     "detect-port": "^2.0.0",
     "html-loader": "^5.0.0",
     "postcss-loader": "^8.1.1",
-    "react": "19.2.0",
+    "react": "19.2.7",
     "react-dev-utils": "12.0.1",
-    "react-dom": "19.2.0",
-    "react-router": "7.15.1",
+    "react-dom": "19.2.7",
+    "react-router": "8.5.1",
     "react-transform-hmr": "1.0.4",
     "style-loader": "^4.0.0",
     "webpack": "^5.105.0",

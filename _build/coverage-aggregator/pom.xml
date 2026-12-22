@@ -5,7 +5,7 @@
   <parent>
     <groupId>io.holunda.c7._</groupId>
     <artifactId>c7-root</artifactId>
-    <version>2026.11.1</version>
+    <version>2026.12.1</version>
     <relativePath>../../pom.xml</relativePath>
   </parent>
 
@@ -78,6 +78,12 @@
     <dependency>
       <groupId>io.holunda</groupId>
       <artifactId>camunda-platform-7-autologin</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+
+    <dependency>
+      <groupId>io.holunda.c7</groupId>
+      <artifactId>c7-rest-clock-util</artifactId>
       <version>${project.version}</version>
     </dependency>
 

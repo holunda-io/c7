@@ -5,7 +5,7 @@
   <parent>
     <groupId>io.holunda.c7._</groupId>
     <artifactId>c7-rest-client-spring-boot-parent</artifactId>
-    <version>2026.11.1</version>
+    <version>2026.12.1</version>
   </parent>
 
   <groupId>io.holunda.c7</groupId>
@@ -78,12 +78,6 @@
       <scope>provided</scope>
     </dependency>
 
-    <!-- Annotation processing -->
-    <dependency>
-      <groupId>org.springframework.boot</groupId>
-      <artifactId>spring-boot-configuration-processor</artifactId>
-      <optional>true</optional>
-    </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-engine</artifactId>

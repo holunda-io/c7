@@ -1,5 +1,7 @@
 The Axon Framework Ingress Adapter is responsible for receiving events on Axon Event bus and sending them for the correlation to the library. 
 
+The adapter declares Spring Boot as `provided`. The consuming application must supply Spring Boot and Axon Framework at runtime.
+
 ### Message
 
 Axon Event Message is received and deserialized by Axon Framework, using the configured message de-serializer and passed to the ingress adapter.

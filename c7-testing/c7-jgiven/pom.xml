@@ -6,7 +6,7 @@
   <parent>
     <groupId>io.holunda.c7._</groupId>
     <artifactId>c7-parent</artifactId>
-    <version>2026.11.1</version>
+    <version>2026.12.1</version>
     <relativePath>../../_build/parent/pom.xml</relativePath>
   </parent>
 
@@ -19,7 +19,6 @@
   <url>https://github.com/holunda-io/camunda-bpm-jgiven/</url>
 
   <properties>
-    <jgiven.version>2.0.3</jgiven.version>
     <jgiven-kotlin.version>2.0.2.1</jgiven-kotlin.version>
 
     <jgiven.report.dir>target/jgiven-reports</jgiven.report.dir>
@@ -181,7 +180,7 @@
           <!-- source from kotlin -->
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>build-helper-maven-plugin</artifactId>
-          <version>3.6.2</version>
+          <version>3.9.0</version>
           <executions>
             <execution>
               <phase>generate-sources</phase>

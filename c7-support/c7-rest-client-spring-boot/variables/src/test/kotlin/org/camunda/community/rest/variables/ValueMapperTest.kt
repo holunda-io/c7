@@ -3,6 +3,8 @@ package org.camunda.community.rest.variables
 import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import org.assertj.core.api.Assertions.assertThat
 import org.camunda.bpm.engine.variable.Variables
+import org.camunda.bpm.engine.variable.type.FileValueType
+import org.camunda.bpm.engine.variable.type.ValueType
 import org.camunda.community.rest.client.model.VariableValueDto
 import org.camunda.community.rest.variables.serialization.JavaSerializationValueSerializer
 import org.camunda.community.rest.variables.serialization.JsonValueSerializer
@@ -14,6 +16,7 @@ import org.junit.jupiter.api.Test
 import org.mockito.internal.util.collections.Sets
 import spinjar.javax.xml.bind.annotation.XmlElement
 import spinjar.javax.xml.bind.annotation.XmlRootElement
+import java.io.File
 import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneOffset
@@ -257,6 +260,23 @@ class ValueMapperTest {
               "</testDataStructure>\n"
       valueInfo = mapOf()
     })
+  }
+
+  @Test
+  fun `can map file type`() {
+    val mapWithFiletype = mapOf<String, Any?>(
+      "file" to ValueType.FILE.createValue(File("pom.xml"),
+        mapOf(FileValueType.VALUE_INFO_FILE_NAME to "pom.xml"))
+    )
+    val dtos = valueMapper.mapValues(mapWithFiletype)
+    assertThat(dtos["file"]).isEqualTo(VariableValueDto().apply {
+      type = "File"
+      value = null
+      valueInfo = mapOf(
+        FileValueType.VALUE_INFO_FILE_NAME to "pom.xml"
+      )
+    })
+
   }
 
 }
