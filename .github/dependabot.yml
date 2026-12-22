@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      exclude:
+        - "io.toolistion:*"
     open-pull-requests-limit: 30
     labels: [ "Type: dependencies" ]
 
