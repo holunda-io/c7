@@ -18,7 +18,6 @@
     <dependency>
       <groupId>org.camunda.bpm.springboot</groupId>
       <artifactId>camunda-bpm-spring-boot-starter-webapp</artifactId>
-      <version>${camunda.version}</version>
     </dependency>
     <dependency>
       <groupId>com.h2database</groupId>
@@ -42,7 +41,6 @@
     <dependency>
       <groupId>org.camunda.bpm.springboot</groupId>
       <artifactId>camunda-bpm-spring-boot-starter-test</artifactId>
-      <version>${camunda.version}</version>
       <scope>test</scope>
       <exclusions>
         <exclusion>
@@ -54,7 +52,6 @@
     <dependency>
       <groupId>org.camunda.bpm</groupId>
       <artifactId>camunda-bpm-junit5</artifactId>
-      <version>${camunda.version}</version>
       <scope>test</scope>
     </dependency>
     <dependency>
