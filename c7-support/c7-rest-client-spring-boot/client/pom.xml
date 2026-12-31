@@ -14,7 +14,6 @@
   <name>support: c7-rest-client-spring-boot - openapi-client</name>
 
   <properties>
-    <openapi-generator-version>7.28.0</openapi-generator-version>
     <camunda.openapi.package>org.camunda.community.rest.client</camunda.openapi.package>
   </properties>
 
@@ -116,7 +115,6 @@
       <plugin>
         <groupId>org.openapitools</groupId>
         <artifactId>openapi-generator-maven-plugin</artifactId>
-        <version>${openapi-generator-version}</version>
         <executions>
           <execution>
             <goals>

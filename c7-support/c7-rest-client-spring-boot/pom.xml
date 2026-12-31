@@ -128,7 +128,6 @@
           <!-- kotlin compiler -->
           <artifactId>kotlin-maven-plugin</artifactId>
           <groupId>org.jetbrains.kotlin</groupId>
-          <version>${kotlin.version}</version>
           <configuration>
             <jvmTarget>${java.version}</jvmTarget>
             <compilerPlugins>

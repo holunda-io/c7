@@ -40,29 +40,9 @@
         <version>${jgiven.version}</version>
       </dependency>
       <dependency>
-        <groupId>com.tngtech.jgiven</groupId>
-        <artifactId>jgiven-junit5</artifactId>
-        <version>${jgiven.version}</version>
-      </dependency>
-      <dependency>
         <groupId>io.toolisticon.testing</groupId>
         <artifactId>jgiven-kotlin</artifactId>
         <version>${jgiven-kotlin.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.camunda.bpm</groupId>
-        <artifactId>camunda-engine</artifactId>
-        <version>${camunda.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.camunda.bpm</groupId>
-        <artifactId>camunda-bpm-assert</artifactId>
-        <version>${camunda.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.camunda.bpm</groupId>
-        <artifactId>camunda-bpm-junit5</artifactId>
-        <version>${camunda.version}</version>
       </dependency>
 
     </dependencies>
@@ -127,7 +107,6 @@
           <!-- java compiler -->
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-compiler-plugin</artifactId>
-          <version>3.16.0</version>
           <configuration>
             <encoding>UTF-8</encoding>
             <source>${java.version}</source>
@@ -163,7 +142,6 @@
           <!-- JGiven Reports -->
           <groupId>com.tngtech.jgiven</groupId>
           <artifactId>jgiven-maven-plugin</artifactId>
-          <version>${jgiven.version}</version>
           <executions>
             <execution>
               <goals>
@@ -180,7 +158,6 @@
           <!-- source from kotlin -->
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>build-helper-maven-plugin</artifactId>
-          <version>3.9.0</version>
           <executions>
             <execution>
               <phase>generate-sources</phase>
